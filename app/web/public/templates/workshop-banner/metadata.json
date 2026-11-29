@@ -1,0 +1,264 @@
+{
+  "id": "workshop",
+  "name": "Workshop Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "LIMITED SEATS",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "watermark",
+      "label": "Watermark",
+      "type": "text",
+      "default": "2026",
+      "targets": [
+        {
+          "selector": ".wm",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "text",
+      "default": "DESIGN WORKSHOP",
+      "targets": [
+        {
+          "selector": ".ws-title",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF9F5B",
+        "targets": [
+          {
+            "selector": ".ws-title",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "dates",
+      "label": "Dates",
+      "type": "text",
+      "default": "OCT 2-18",
+      "targets": [
+        {
+          "selector": ".ws-dates",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".ws-dates",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "meta1",
+      "label": "Detail · Time",
+      "type": "text",
+      "default": "10AM – 4PM",
+      "targets": [
+        {
+          "selector": "#meta-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#C7C7C7",
+        "targets": [
+          {
+            "selector": "#meta-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "meta2",
+      "label": "Detail · Location",
+      "type": "text",
+      "default": "Remote · Live",
+      "targets": [
+        {
+          "selector": "#meta-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#C7C7C7",
+        "targets": [
+          {
+            "selector": "#meta-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "meta3",
+      "label": "Detail · Level",
+      "type": "text",
+      "default": "Beginner friendly",
+      "targets": [
+        {
+          "selector": "#meta-3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#C7C7C7",
+        "targets": [
+          {
+            "selector": "#meta-3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "text",
+      "default": "Hands-on · Figma to production code",
+      "targets": [
+        {
+          "selector": ".ws-desc",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": ".ws-desc",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "instructor",
+      "label": "Instructor",
+      "type": "text",
+      "default": "Led by Alex Rivera · Sr. Design Engineer",
+      "targets": [
+        {
+          "selector": ".instructor",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#808080",
+        "targets": [
+          {
+            "selector": ".instructor",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ctaText",
+      "label": "Button Text",
+      "type": "text",
+      "default": "REGISTER",
+      "targets": [
+        {
+          "selector": ".register",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".register",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".workshop",
+          "type": "style",
+          "property": "borderTopColor"
+        },
+        {
+          "selector": ".register",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#211C18",
+      "targets": [
+        {
+          "selector": ".workshop",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

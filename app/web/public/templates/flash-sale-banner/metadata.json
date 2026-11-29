@@ -1,0 +1,232 @@
+{
+  "id": "flash-sale",
+  "name": "Flash Sale Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "brandName",
+      "label": "Brand Name",
+      "type": "text",
+      "default": "Giraffic",
+      "targets": [
+        {
+          "selector": ".brand",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".brand",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "limitedText",
+      "label": "Limited Badge",
+      "type": "text",
+      "default": "LIMITED",
+      "targets": [
+        {
+          "selector": ".limited",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".limited",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "discountPercent",
+      "label": "Discount Percentage",
+      "type": "text",
+      "default": "50%",
+      "targets": [
+        {
+          "selector": ".discount-num",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".discount-num",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "offText",
+      "label": "Off Label",
+      "type": "text",
+      "default": "OFF",
+      "targets": [
+        {
+          "selector": ".off",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".off",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "saleTitle",
+      "label": "Sale Title",
+      "type": "text",
+      "default": "FLASH SALE",
+      "targets": [
+        {
+          "selector": ".flash",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".flash",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "description",
+      "label": "Description Text",
+      "type": "textarea",
+      "default": "Lorem ipsum dolor sit amet, eustomed tempor incidunt ut labore et dolore magna aliqua.",
+      "targets": [
+        {
+          "selector": ".desc",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": ".desc",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "shopText",
+      "label": "Shop Button",
+      "type": "text",
+      "default": "SHOP NOW",
+      "targets": [
+        {
+          "selector": ".btn-primary",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".btn-primary",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "promoCode",
+      "label": "Promo Code",
+      "type": "text",
+      "default": "GIRAFFIC",
+      "targets": [
+        {
+          "selector": ".code",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".code",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".limited",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": ".btn-primary",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": ".btn-outline",
+          "type": "style",
+          "property": "borderColor"
+        },
+        {
+          "selector": ".btn-outline",
+          "type": "style",
+          "property": "color"
+        },
+        {
+          "selector": ".divider",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0A0A0A",
+      "targets": [
+        {
+          "selector": ".card",
+          "type": "style",
+          "property": "background"
+        }
+      ]
+    }
+  ]
+}

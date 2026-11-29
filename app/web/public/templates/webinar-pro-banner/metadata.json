@@ -1,0 +1,266 @@
+{
+  "id": "webinar-pro",
+  "name": "Webinar Pro Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "logoInitial",
+      "label": "Logo Initial",
+      "type": "text",
+      "default": "G",
+      "targets": [
+        {
+          "selector": ".logo",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".logo",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "webinarBadge",
+      "label": "Webinar Badge",
+      "type": "text",
+      "default": "LIVE WEBINAR",
+      "targets": [
+        {
+          "selector": ".web-badge",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFA25E",
+        "targets": [
+          {
+            "selector": ".web-badge",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "text",
+      "default": "HOW TO MASTER DIGITAL DESIGN",
+      "targets": [
+        {
+          "selector": "h3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "h3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "speakerName",
+      "label": "Speaker Name",
+      "type": "text",
+      "default": "Jenna Diaz",
+      "targets": [
+        {
+          "selector": ".speaker-name",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".speaker-name",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "speakerRole",
+      "label": "Speaker Role",
+      "type": "text",
+      "default": "Sr. Product Designer",
+      "targets": [
+        {
+          "selector": ".speaker-role",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": ".speaker-role",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "speakerInitials",
+      "label": "Speaker Initials",
+      "type": "text",
+      "default": "JD",
+      "targets": [
+        {
+          "selector": ".speaker-avatar",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".speaker-avatar",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "detail1",
+      "label": "Detail · Date",
+      "type": "text",
+      "default": "Dec 14",
+      "targets": [
+        {
+          "selector": "#detail-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": "#detail-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "detail2",
+      "label": "Detail · Time",
+      "type": "text",
+      "default": "6:00 PM EST",
+      "targets": [
+        {
+          "selector": "#detail-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": "#detail-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "detail3",
+      "label": "Detail · Platform",
+      "type": "text",
+      "default": "Zoom",
+      "targets": [
+        {
+          "selector": "#detail-3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": "#detail-3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ctaText",
+      "label": "Button Text",
+      "type": "text",
+      "default": "JOIN THE WEBINAR",
+      "targets": [
+        {
+          "selector": ".join-btn",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".join-btn",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".logo",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": ".speaker-avatar",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": ".join-btn",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0D0D0D",
+      "targets": [
+        {
+          "selector": ".webinar",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

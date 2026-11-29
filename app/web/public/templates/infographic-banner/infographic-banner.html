@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infographic | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+      html, body {
+        width: 100%; height: 100%;
+        overflow: hidden;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .info {
+        position: relative;
+        width: 100%; height: 100%;
+        background: #11131f;
+        border-left: 10px solid #ff6b00;
+        color: #fff;
+        overflow: hidden;
+        isolation: isolate;
+      }
+
+      .info::after {
+        content: "";
+        position: absolute; inset: 0; z-index: 5;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+      }
+
+      .grid-bg {
+        position: absolute; inset: 0; z-index: 0;
+        background-image:
+          linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+        background-size: 40px 40px;
+        pointer-events: none;
+      }
+
+      .sticker {
+        position: absolute; top: 2.5rem; right: 2.5rem; z-index: 3;
+        transform: rotate(6deg);
+        background: #ff6b00; color: #11131f;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 0.75rem; letter-spacing: 0.1em;
+        padding: 0.5rem 0.9rem; border-radius: 0.6rem;
+      }
+
+      .inner {
+        position: relative; z-index: 2;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1.75rem;
+        padding: 4rem 4.5rem;
+      }
+
+      .info-title {
+        font-size: 2.6rem; font-weight: 800;
+        letter-spacing: -0.02em; color: #fff;
+      }
+
+      .title-hl { color: #ff6b00; }
+
+      .stat-grid { display: flex; gap: 1.25rem; }
+
+      .stat {
+        position: relative;
+        flex: 1;
+        background: #1b1f31;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 1.25rem;
+        padding: 1.5rem 1.25rem;
+        text-align: left;
+        overflow: hidden;
+      }
+
+      .stat::before {
+        content: "";
+        position: absolute; top: 0; left: 0; right: 0;
+        height: 4px; background: #ff6b00;
+      }
+
+      .num { font-size: 2.6rem; font-weight: 800; letter-spacing: -0.02em; color: #ff6b00; }
+      .lbl {
+        margin-top: 0.2rem;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.78rem; letter-spacing: 0.04em;
+        color: rgba(255, 255, 255, 0.6);
+      }
+
+      .bar {
+        margin-top: 0.9rem;
+        height: 6px; border-radius: 3px;
+        background: rgba(255,255,255,0.1);
+        overflow: hidden;
+      }
+      .bar span { display: block; height: 100%; border-radius: 3px; background: #ff6b00; }
+
+      .foot { display: flex; align-items: center; gap: 0.9rem; }
+      .footnote { font-size: 0.95rem; color: rgba(255, 255, 255, 0.55); }
+      .source {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.72rem; letter-spacing: 0.04em;
+        color: rgba(255, 255, 255, 0.35);
+        padding-left: 0.9rem;
+        border-left: 1px solid rgba(255,255,255,0.15);
+      }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .inner { gap: 2.25rem; padding: 4.5rem; }
+        .info-title { font-size: 3rem; }
+        .num { font-size: 3rem; }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .info { border-left-width: 14px; }
+        .inner { justify-content: center; gap: 2.5rem; padding: 5rem 4rem; }
+        .info-title { font-size: 4rem; }
+        .stat-grid { flex-direction: column; }
+        .num { font-size: 4rem; }
+        .lbl { font-size: 1.1rem; }
+        .foot { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+        .footnote { font-size: 1.4rem; }
+        .source { font-size: 1rem; padding-left: 0; border-left: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="info">
+      <div class="grid-bg"></div>
+      <div class="sticker">REPORT '26</div>
+      <div class="inner">
+        <div class="info-title">
+          <span class="title-pre">ANALYTICS</span>
+          <span class="title-hl">GROWTH</span>
+        </div>
+        <div class="stat-grid">
+          <div class="stat">
+            <div class="num" id="num-1">87%</div>
+            <div class="lbl" id="lbl-1">Engagement</div>
+            <div class="bar"><span style="width: 100%"></span></div>
+          </div>
+          <div class="stat">
+            <div class="num" id="num-2">2.4x</div>
+            <div class="lbl" id="lbl-2">Conversion</div>
+            <div class="bar"><span style="width: 100%"></span></div>
+          </div>
+          <div class="stat">
+            <div class="num" id="num-3">145%</div>
+            <div class="lbl" id="lbl-3">ROI</div>
+            <div class="bar"><span style="width: 100%"></span></div>
+          </div>
+        </div>
+        <div class="foot">
+          <span class="footnote">Data-driven design delivers results.</span>
+          <span class="source">Source: Giraffic Labs 2026</span>
+        </div>
+      </div>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>

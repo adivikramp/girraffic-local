@@ -1,0 +1,252 @@
+{
+  "id": "listicle",
+  "name": "Listicle Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "HOT LIST",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "text",
+      "default": "5 Design Trends 2026",
+      "targets": [
+        {
+          "selector": "h2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "h2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "subtitle",
+      "label": "Subtitle",
+      "type": "text",
+      "default": "The shifts shaping next year",
+      "targets": [
+        {
+          "selector": ".subtitle",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": ".subtitle",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "item1",
+      "label": "List Item 1",
+      "type": "text",
+      "default": "Bold neo-brutalism",
+      "targets": [
+        {
+          "selector": "li:nth-child(1) .item-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "li:nth-child(1) .item-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "item2",
+      "label": "List Item 2",
+      "type": "text",
+      "default": "Kinetic typography",
+      "targets": [
+        {
+          "selector": "li:nth-child(2) .item-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "li:nth-child(2) .item-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "item3",
+      "label": "List Item 3",
+      "type": "text",
+      "default": "Organic gradients",
+      "targets": [
+        {
+          "selector": "li:nth-child(3) .item-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "li:nth-child(3) .item-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "item4",
+      "label": "List Item 4",
+      "type": "text",
+      "default": "3D surrealism",
+      "targets": [
+        {
+          "selector": "li:nth-child(4) .item-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "li:nth-child(4) .item-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "item5",
+      "label": "List Item 5",
+      "type": "text",
+      "default": "Maximalist grids",
+      "targets": [
+        {
+          "selector": "li:nth-child(5) .item-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "li:nth-child(5) .item-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "footText",
+      "label": "Footer",
+      "type": "text",
+      "default": "girraffic.com/blog · 4 min read",
+      "targets": [
+        {
+          "selector": ".foot-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#666666",
+        "targets": [
+          {
+            "selector": ".foot-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#EC4899",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": "h2",
+          "type": "style",
+          "property": "borderLeftColor"
+        },
+        {
+          "selector": ".num",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0C0B0B",
+      "targets": [
+        {
+          "selector": ".listicle",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

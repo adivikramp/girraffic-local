@@ -1,0 +1,21 @@
+{
+  "hero": {
+    "title": "One design, every platform size.",
+    "body": "Pick a template, fill in your brand, and export every social size in one click - sales, hiring, events, anything.",
+    "sourceLabel": "Your design",
+    "step1Label": "Add your brand",
+    "step1Note": "a few fields - not 40 layers",
+    "step2Label": "Every platform & size"
+  },
+  "useCases": {
+    "heading": "A template for every kind of post.",
+    "body": "Flash sales, hiring, quotes, launches and more - start from a design built for the moment, not a blank canvas."
+  },
+  "howItWorks": {
+    "heading": "No design tools. No fuss. Three quick moves.",
+    "body": "Girraffic handles the layout, sizing and exporting. You just bring your words and your brand."
+  },
+  "explore": {
+    "heading": "Explore our Modern Templates"
+  }
+}

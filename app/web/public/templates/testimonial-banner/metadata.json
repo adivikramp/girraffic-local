@@ -1,0 +1,208 @@
+{
+  "id": "testimonial",
+  "name": "Testimonial Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "★ 5.0",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#1A1207",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stars",
+      "label": "Star Rating",
+      "type": "text",
+      "default": "★★★★★",
+      "targets": [
+        {
+          "selector": ".stars",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFB300",
+        "targets": [
+          {
+            "selector": ".stars",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "quoteText",
+      "label": "Quote Text",
+      "type": "textarea",
+      "default": "Giraffic completely transformed our digital presence. The team is absolute magic.",
+      "targets": [
+        {
+          "selector": ".quote",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#EAEAEA",
+        "targets": [
+          {
+            "selector": ".quote",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "personName",
+      "label": "Person Name",
+      "type": "text",
+      "default": "Jamie Lin",
+      "targets": [
+        {
+          "selector": ".name",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".name",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "personTitle",
+      "label": "Person Title",
+      "type": "text",
+      "default": "Creative Director",
+      "targets": [
+        {
+          "selector": ".title",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFAE70",
+        "targets": [
+          {
+            "selector": ".title",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "text",
+      "default": "Acme Studios",
+      "targets": [
+        {
+          "selector": ".company",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#666666",
+        "targets": [
+          {
+            "selector": ".company",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "personInitials",
+      "label": "Avatar Initials",
+      "type": "text",
+      "default": "JL",
+      "targets": [
+        {
+          "selector": ".avatar",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".avatar",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#FFB300",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".quote-icon",
+          "type": "style",
+          "property": "color"
+        },
+        {
+          "selector": ".avatar",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0F172A",
+      "targets": [
+        {
+          "selector": ".testi",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

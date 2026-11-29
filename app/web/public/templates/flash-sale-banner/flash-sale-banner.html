@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flash Sale Banner | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #0a0a0a;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .card {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(145deg, #1a1a1a 0%, #000000 100%);
+        overflow: hidden;
+        isolation: isolate;
+        color: #fff;
+      }
+
+      .card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+        z-index: 4;
+      }
+
+      .inner {
+        position: relative;
+        z-index: 2;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 0.9rem;
+        padding: 3.5rem;
+      }
+
+      .badge-row {
+        position: absolute;
+        top: 2.5rem;
+        left: 3rem;
+        right: 3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .limited {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        background: #ff6b00;
+        padding: 0.45rem 1rem;
+        border-radius: 9999px;
+        font-weight: 800;
+        font-size: 0.72rem;
+        letter-spacing: 0.08em;
+        color: #000;
+        text-transform: uppercase;
+      }
+
+      .limited::before {
+        content: "";
+        width: 0.45rem;
+        height: 0.45rem;
+        border-radius: 50%;
+        background: #000;
+        animation: blink 1.4s steps(1) infinite;
+      }
+
+      @keyframes blink {
+        50% {
+          opacity: 0.25;
+        }
+      }
+
+      .brand {
+        color: #ff6b00;
+        font-weight: 700;
+        font-size: 1rem;
+        letter-spacing: -0.01em;
+      }
+
+      .discount {
+        font-size: 8rem;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        line-height: 0.9;
+        color: #fff;
+      }
+
+      .discount .off {
+        font-size: 2.4rem;
+        font-weight: 700;
+        vertical-align: super;
+        margin-left: 0.25rem;
+        color: #ff6b00;
+      }
+
+      .flash {
+        font-size: 2.4rem;
+        font-weight: 800;
+        color: #ff6b00;
+        letter-spacing: -0.02em;
+        text-transform: uppercase;
+      }
+
+      .divider {
+        width: 4.5rem;
+        height: 3px;
+        background: #ff6b00;
+        margin: 0.6rem auto;
+        border-radius: 4px;
+      }
+
+      .desc {
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 1rem;
+        line-height: 1.45;
+        max-width: 36rem;
+        margin-bottom: 0.6rem;
+      }
+
+      .cta-group {
+        display: flex;
+        gap: 0.9rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: #ff6b00;
+        border: none;
+        padding: 0.9rem 1.75rem;
+        border-radius: 9999px;
+        font-weight: 800;
+        font-size: 0.95rem;
+        color: #000;
+        cursor: pointer;
+        font-family: inherit;
+        transition: 0.2s;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-outline {
+        background: transparent;
+        border: 1px solid #ff6b00;
+        padding: 0.9rem 1.75rem;
+        border-radius: 9999px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: #ff6b00;
+        cursor: pointer;
+        font-family: "JetBrains Mono", monospace;
+        letter-spacing: 0.02em;
+      }
+
+      /*
+      Background graphics
+      */
+      #watermark {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-18deg);
+        font-size: 16rem;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        color: rgba(255, 255, 255, 0.03);
+        white-space: nowrap;
+        pointer-events: none;
+        user-select: none;
+        z-index: 1;
+      }
+
+      .spark {
+        position: absolute;
+        background: #ff6b00;
+        clip-path: polygon(
+          50% 0,
+          60% 40%,
+          100% 50%,
+          60% 60%,
+          50% 100%,
+          40% 60%,
+          0 50%,
+          40% 40%
+        );
+        pointer-events: none;
+        z-index: 3;
+      }
+      .spark.s1 {
+        width: 2.2rem;
+        height: 2.2rem;
+        top: 4.5rem;
+        left: 16%;
+        opacity: 0.9;
+      }
+      .spark.s2 {
+        width: 1.3rem;
+        height: 1.3rem;
+        top: 35%;
+        right: 12%;
+        opacity: 0.7;
+      }
+      .spark.s3 {
+        width: 1.6rem;
+        height: 1.6rem;
+        bottom: 20%;
+        left: 12%;
+        opacity: 0.8;
+      }
+      .spark.s4 {
+        width: 1rem;
+        height: 1rem;
+        top: 22%;
+        left: 28%;
+        opacity: 0.55;
+      }
+
+      /*
+      Ticket notches
+      */
+      .notch {
+        position: absolute;
+        width: 3rem;
+        height: 3rem;
+        background: #0a0a0a;
+        border-radius: 50%;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 3;
+      }
+      .notch.left {
+        left: -1.5rem;
+      }
+      .notch.right {
+        right: -1.5rem;
+      }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .discount {
+          font-size: 9rem;
+        }
+        .discount .off {
+          font-size: 2.75rem;
+        }
+        .flash {
+          font-size: 2.75rem;
+        }
+        .desc {
+          font-size: 1.1rem;
+        }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .inner {
+          gap: 1.4rem;
+          padding: 4rem 3.5rem;
+        }
+        .badge-row {
+          top: 3.5rem;
+          left: 3.5rem;
+          right: 3.5rem;
+        }
+        .limited {
+          font-size: 0.95rem;
+          padding: 0.6rem 1.3rem;
+        }
+        .brand {
+          font-size: 1.4rem;
+        }
+        .discount {
+          font-size: 11rem;
+        }
+        .discount .off {
+          font-size: 3.5rem;
+        }
+        .flash {
+          font-size: 3.6rem;
+        }
+        .divider {
+          width: 6rem;
+          height: 4px;
+          margin: 1rem auto;
+        }
+        .desc {
+          font-size: 1.45rem;
+          max-width: 100%;
+          margin-bottom: 1rem;
+        }
+        .cta-group {
+          gap: 1.2rem;
+        }
+        .btn-primary,
+        .btn-outline {
+          font-size: 1.3rem;
+          padding: 1.2rem 2.4rem;
+        }
+        #watermark {
+          font-size: 26rem;
+        }
+        .spark.s1 {
+          width: 3.2rem;
+          height: 3.2rem;
+          top: 8rem;
+        }
+        .spark.s2 {
+          width: 2rem;
+          height: 2rem;
+        }
+        .spark.s3 {
+          width: 2.4rem;
+          height: 2.4rem;
+        }
+        .spark.s4 {
+          width: 1.6rem;
+          height: 1.6rem;
+        }
+        .notch {
+          width: 4rem;
+          height: 4rem;
+        }
+        .notch.left {
+          left: -2rem;
+        }
+        .notch.right {
+          right: -2rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <div id="watermark">SALE</div>
+      <span class="spark s1"></span>
+      <span class="spark s2"></span>
+      <span class="spark s3"></span>
+      <span class="spark s4"></span>
+      <div class="notch left"></div>
+      <div class="notch right"></div>
+      <div class="badge-row">
+        <span class="limited">LIMITED</span><span class="brand">Giraffic</span>
+      </div>
+      <div class="inner">
+        <div class="discount">
+          <span class="discount-num">50%</span><span class="off">OFF</span>
+        </div>
+        <div class="flash">FLASH SALE</div>
+        <div class="divider"></div>
+        <div class="desc">
+          Lorem ipsum dolor sit amet, eustomed tempor incidunt ut labore et
+          dolore magna aliqua.
+        </div>
+        <div class="cta-group">
+          <button class="btn-primary">SHOP NOW</button
+          ><button class="btn-outline">
+            CODE: <span class="code">GIRAFFIC</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>

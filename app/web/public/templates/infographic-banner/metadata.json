@@ -1,0 +1,291 @@
+{
+  "id": "infographic",
+  "name": "Infographic Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "REPORT '26",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#11131F",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "titlePrefix",
+      "label": "Title Prefix",
+      "type": "text",
+      "default": "ANALYTICS",
+      "targets": [
+        {
+          "selector": ".title-pre",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".title-pre",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "title",
+      "label": "Title Highlight",
+      "type": "text",
+      "default": "GROWTH",
+      "targets": [
+        {
+          "selector": ".title-hl",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".title-hl",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat1Value",
+      "label": "Stat 1 Value",
+      "type": "text",
+      "default": "87%",
+      "targets": [
+        {
+          "selector": "#num-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": "#num-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat1Label",
+      "label": "Stat 1 Label",
+      "type": "text",
+      "default": "Engagement",
+      "targets": [
+        {
+          "selector": "#lbl-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": "#lbl-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat2Value",
+      "label": "Stat 2 Value",
+      "type": "text",
+      "default": "2.4x",
+      "targets": [
+        {
+          "selector": "#num-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": "#num-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat2Label",
+      "label": "Stat 2 Label",
+      "type": "text",
+      "default": "Conversion",
+      "targets": [
+        {
+          "selector": "#lbl-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": "#lbl-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat3Value",
+      "label": "Stat 3 Value",
+      "type": "text",
+      "default": "145%",
+      "targets": [
+        {
+          "selector": "#num-3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": "#num-3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat3Label",
+      "label": "Stat 3 Label",
+      "type": "text",
+      "default": "ROI",
+      "targets": [
+        {
+          "selector": "#lbl-3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": "#lbl-3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "footnote",
+      "label": "Footnote",
+      "type": "text",
+      "default": "Data-driven design delivers results.",
+      "targets": [
+        {
+          "selector": ".footnote",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": ".footnote",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "type": "text",
+      "default": "Source: Giraffic Labs 2026",
+      "targets": [
+        {
+          "selector": ".source",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#595959",
+        "targets": [
+          {
+            "selector": ".source",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".info",
+          "type": "style",
+          "property": "borderLeftColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#11131F",
+      "targets": [
+        {
+          "selector": ".info",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

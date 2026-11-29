@@ -1,0 +1,247 @@
+{
+  "id": "concert-series",
+  "name": "Concert Series Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "ALL AGES",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "badge",
+      "label": "Badge",
+      "type": "text",
+      "default": "Live music",
+      "targets": [
+        {
+          "selector": ".badge",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".badge",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "text",
+      "default": "CONCERT SERIES",
+      "targets": [
+        {
+          "selector": ".concert-title",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".concert-title",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "artist1",
+      "label": "Artist 1",
+      "type": "text",
+      "default": "The Nocturnes",
+      "targets": [
+        {
+          "selector": "#artist-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#E6E6E6",
+        "targets": [
+          {
+            "selector": "#artist-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "artist2",
+      "label": "Artist 2",
+      "type": "text",
+      "default": "Violet Static",
+      "targets": [
+        {
+          "selector": "#artist-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#E6E6E6",
+        "targets": [
+          {
+            "selector": "#artist-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "artist3",
+      "label": "Artist 3",
+      "type": "text",
+      "default": "Midnight Echo",
+      "targets": [
+        {
+          "selector": "#artist-3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#E6E6E6",
+        "targets": [
+          {
+            "selector": "#artist-3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "dateLocation",
+      "label": "Date & Location",
+      "type": "text",
+      "default": "LIVE · OCT 2-18 · SF",
+      "targets": [
+        {
+          "selector": ".concert-date",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#B3B3B3",
+        "targets": [
+          {
+            "selector": ".concert-date",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "price",
+      "label": "Price",
+      "type": "text",
+      "default": "From $45",
+      "targets": [
+        {
+          "selector": ".price",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".price",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ctaText",
+      "label": "Button Text",
+      "type": "text",
+      "default": "GET TICKETS",
+      "targets": [
+        {
+          "selector": ".tickets-btn",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#0B0810",
+        "targets": [
+          {
+            "selector": ".tickets-btn",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#7C3AED",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".tickets-btn",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0B0814",
+      "targets": [
+        {
+          "selector": ".concert",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

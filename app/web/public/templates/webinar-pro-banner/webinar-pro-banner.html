@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Webinar Pro | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #111;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .webinar {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        background: #0d0d0d;
+        overflow: hidden;
+        isolation: isolate;
+        color: #fff;
+      }
+
+      .webinar::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+        z-index: 4;
+      }
+
+      .inner {
+        position: relative;
+        z-index: 2;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1.6rem;
+        padding: 3.5rem;
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        background: #ff6b00;
+        width: 3.25rem;
+        height: 3.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0.9rem;
+        font-weight: 800;
+        font-size: 1.5rem;
+        color: #000;
+        box-shadow: 0 8px 24px rgba(255, 107, 0, 0.35);
+      }
+
+      .web-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: rgba(255, 107, 0, 0.1);
+        border: 1px solid rgba(255, 107, 0, 0.25);
+        padding: 0.5rem 1rem;
+        border-radius: 9999px;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #ffa25e;
+      }
+
+      .web-badge::before {
+        content: "";
+        width: 0.5rem;
+        height: 0.5rem;
+        border-radius: 50%;
+        background: #ff6b00;
+        box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.5);
+        animation: pulse 1.8s ease-out infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.5);
+        }
+        70% {
+          box-shadow: 0 0 0 0.5rem rgba(255, 107, 0, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(255, 107, 0, 0);
+        }
+      }
+
+      h3 {
+        font-size: 3rem;
+        font-weight: 800;
+        color: #fff;
+        letter-spacing: -0.03em;
+        line-height: 1;
+        text-wrap: balance;
+      }
+
+      .speaker {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 9999px;
+        padding: 0.5rem 1.4rem 0.5rem 0.5rem;
+        width: fit-content;
+      }
+
+      .speaker-avatar {
+        width: 3rem;
+        height: 3rem;
+        background: #ff6b00;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 1rem;
+        color: #000;
+        flex-shrink: 0;
+      }
+
+      .speaker-name {
+        font-weight: 700;
+        font-size: 1.05rem;
+        letter-spacing: -0.01em;
+      }
+
+      .speaker-role {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.55);
+      }
+
+      .detail {
+        display: flex;
+        align-items: center;
+        gap: 0.65rem;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.82rem;
+        letter-spacing: 0.04em;
+        color: rgba(255, 255, 255, 0.55);
+        text-transform: uppercase;
+      }
+
+      .detail span {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.65rem;
+      }
+      .detail span:not(:first-child)::before {
+        content: "";
+        width: 0.3rem;
+        height: 0.3rem;
+        border-radius: 50%;
+        background: #ff6b00;
+      }
+
+      .join-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.6rem;
+        background: #ff6b00;
+        border: none;
+        padding: 1.1rem;
+        border-radius: 9999px;
+        font-weight: 800;
+        font-size: 1.05rem;
+        color: #000;
+        cursor: pointer;
+        font-family: inherit;
+        transition: 0.2s;
+      }
+
+      .join-btn:hover {
+        transform: translateY(-2px);
+      }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .inner {
+          gap: 2rem;
+          padding: 4rem;
+        }
+        h3 {
+          font-size: 3.6rem;
+        }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .inner {
+          justify-content: center;
+          gap: 2.6rem;
+          padding: 6rem 4rem;
+        }
+        .header {
+          margin-bottom: 1rem;
+        }
+        .logo {
+          width: 4.25rem;
+          height: 4.25rem;
+          font-size: 2rem;
+          border-radius: 1.2rem;
+        }
+        .web-badge {
+          font-size: 0.95rem;
+          padding: 0.7rem 1.4rem;
+        }
+        h3 {
+          font-size: 5.5rem;
+        }
+        .speaker {
+          gap: 1.1rem;
+          padding: 0.7rem 1.8rem 0.7rem 0.7rem;
+        }
+        .speaker-avatar {
+          width: 4rem;
+          height: 4rem;
+          font-size: 1.3rem;
+        }
+        .speaker-name {
+          font-size: 1.5rem;
+        }
+        .speaker-role {
+          font-size: 1.05rem;
+        }
+        .detail {
+          font-size: 1.15rem;
+          gap: 1rem;
+        }
+        .join-btn {
+          font-size: 1.55rem;
+          padding: 1.5rem;
+          margin-top: 1rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="webinar">
+      <div class="inner">
+        <div class="header">
+          <div class="logo">G</div>
+          <div class="web-badge">LIVE WEBINAR</div>
+        </div>
+        <h3>HOW TO MASTER <br />DIGITAL DESIGN</h3>
+        <div class="speaker">
+          <div class="speaker-avatar">JD</div>
+          <div>
+            <div class="speaker-name">Jenna Diaz</div>
+            <div class="speaker-role">Sr. Product Designer</div>
+          </div>
+        </div>
+        <div class="detail">
+          <span id="detail-1">Dec 14</span><span id="detail-2">6:00 PM EST</span
+          ><span id="detail-3">Zoom</span>
+        </div>
+        <button class="join-btn">JOIN THE WEBINAR</button>
+      </div>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>

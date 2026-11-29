@@ -1,0 +1,216 @@
+{
+  "id": "live-event",
+  "name": "Live Event Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "ON AIR",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "eventBadge",
+      "label": "Event Badge",
+      "type": "text",
+      "default": "LIVE EVENT",
+      "targets": [
+        {
+          "selector": ".badge-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".badge-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "eventTitle",
+      "label": "Event Title",
+      "type": "text",
+      "default": "Product Launch 2026",
+      "targets": [
+        {
+          "selector": ".event-title",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".event-title",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "timerValue",
+      "label": "Timer Value",
+      "type": "text",
+      "default": "02:01:07",
+      "targets": [
+        {
+          "selector": ".timer",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".timer",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "viewers",
+      "label": "Viewers",
+      "type": "text",
+      "default": "12,480 watching now",
+      "targets": [
+        {
+          "selector": ".viewers",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#B3B3B3",
+        "targets": [
+          {
+            "selector": ".viewers",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ctaText",
+      "label": "Button Text",
+      "type": "text",
+      "default": "JOIN STREAM",
+      "targets": [
+        {
+          "selector": ".join",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".join",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "platform",
+      "label": "Platform",
+      "type": "text",
+      "default": "Streaming on YouTube · Twitch",
+      "targets": [
+        {
+          "selector": ".platform",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#666666",
+        "targets": [
+          {
+            "selector": ".platform",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#FF3B3B",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".live-badge",
+          "type": "style",
+          "property": "borderColor"
+        }
+      ]
+    },
+    {
+      "key": "buttonBgColor",
+      "label": "Button Background",
+      "type": "color",
+      "default": "#FFFFFF",
+      "targets": [
+        {
+          "selector": ".join",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#050507",
+      "targets": [
+        {
+          "selector": ".live",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

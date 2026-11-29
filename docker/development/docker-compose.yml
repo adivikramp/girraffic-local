@@ -1,0 +1,89 @@
+name: girraffic-dev
+
+services:
+  # Postgres
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: girraffic
+      POSTGRES_PASSWORD: girraffic
+      POSTGRES_DB: girraffic
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../../schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U girraffic -d girraffic"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Redis
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  # pgAdmin
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@girraffic.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin:/var/lib/pgadmin
+    depends_on:
+      - db
+
+  # .NET API
+  api:
+    build:
+      context: ../..
+      dockerfile: docker/development/Dockerfile.api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+      # Override appsettings to use the local containers, not remote Railway.
+      ConnectionStrings__DefaultConnection: "Host=db;Port=5432;Database=girraffic;Username=girraffic;Password=girraffic"
+      ConnectionStrings__RedisConnection: "redis:6379,abortConnect=false"
+    volumes:
+      - ../../Girraffic.Api:/src/Girraffic.Api
+      - nuget:/root/.nuget/packages
+    ports:
+      - "5287:5287"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+
+  # Next.js web
+  web:
+    build:
+      context: ../..
+      dockerfile: docker/development/Dockerfile.web
+    environment:
+      # Server-side proxy target (next.config rewrites /auth/* → API).
+      API_URL: "http://api:5287"
+      # Browser uses relative URLs through the proxy → same-origin cookies.
+      NEXT_PUBLIC_API_URL: ""
+      # Poll for file changes across the bind mount (Windows/macOS hosts).
+      WATCHPACK_POLLING: "true"
+    volumes:
+      - ../../app/web:/app/web
+      - web_node_modules:/app/web/node_modules
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  nuget:
+  web_node_modules:
+  pgadmin:

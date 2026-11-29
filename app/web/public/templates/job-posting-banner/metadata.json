@@ -1,0 +1,345 @@
+{
+  "id": "job-posting",
+  "name": "Job Posting Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "companyName",
+      "label": "Company Name",
+      "type": "text",
+      "default": "Girraffic",
+      "targets": [
+        {
+          "selector": "#company-logo",
+          "type": "text",
+          "property": "textContent",
+          "transform": "initial"
+        },
+        {
+          "selector": "#company-name-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "#company-name-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "weAreText",
+      "label": "Heading Line 1",
+      "type": "text",
+      "default": "WE ARE",
+      "targets": [
+        {
+          "selector": "#we-are-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "#we-are-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "hiringWord",
+      "label": "Heading Line 2",
+      "type": "text",
+      "default": "HIRING!",
+      "targets": [
+        {
+          "selector": "#hiring-word",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": "#hiring-word",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "jobTitle",
+      "label": "Job Title",
+      "type": "text",
+      "default": "SENIOR UI/UX DESIGNER",
+      "targets": [
+        {
+          "selector": "#job-title",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#111111",
+        "targets": [
+          {
+            "selector": "#job-title",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "roleTag",
+      "label": "Role Tag",
+      "type": "text",
+      "default": "Design · Full-time · Remote",
+      "targets": [
+        {
+          "selector": "#role-tag",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": "#role-tag",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "statusText",
+      "label": "Status Text",
+      "type": "text",
+      "default": "Now hiring",
+      "targets": [
+        {
+          "selector": "#status-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#B3B3B3",
+        "targets": [
+          {
+            "selector": "#status-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "perk1",
+      "label": "Perk 1",
+      "type": "text",
+      "default": "Remote-first",
+      "targets": [
+        {
+          "selector": "#perk-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#C7C7C7",
+        "targets": [
+          {
+            "selector": "#perk-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "perk2",
+      "label": "Perk 2",
+      "type": "text",
+      "default": "Equity",
+      "targets": [
+        {
+          "selector": "#perk-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#C7C7C7",
+        "targets": [
+          {
+            "selector": "#perk-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "perk3",
+      "label": "Perk 3",
+      "type": "text",
+      "default": "4-day week",
+      "targets": [
+        {
+          "selector": "#perk-3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#C7C7C7",
+        "targets": [
+          {
+            "selector": "#perk-3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "avatarUrl",
+      "label": "Avatar URL",
+      "type": "image",
+      "default": "",
+      "targets": [
+        {
+          "selector": "#avatar-img",
+          "type": "src"
+        }
+      ]
+    },
+    {
+      "key": "ctaText",
+      "label": "CTA Text",
+      "type": "text",
+      "default": "Join our creative herd.",
+      "targets": [
+        {
+          "selector": "#cta-text",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "#cta-text",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "applyText",
+      "label": "Apply Button",
+      "type": "text",
+      "default": "Apply Now",
+      "targets": [
+        {
+          "selector": "#apply-btn",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#111111",
+        "targets": [
+          {
+            "selector": "#apply-btn",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "footerNote",
+      "label": "Footer Note",
+      "type": "text",
+      "default": "girraffic.com/careers",
+      "targets": [
+        {
+          "selector": "#footer-note",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#737373",
+        "targets": [
+          {
+            "selector": "#footer-note",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": "#company-logo",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": "#job-title-tag",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": "#avatar-border",
+          "type": "style",
+          "property": "borderColor"
+        },
+        {
+          "selector": "#avatar-ring",
+          "type": "style",
+          "property": "borderColor",
+          "alpha": 0.3
+        },
+        {
+          "selector": "#apply-btn",
+          "type": "pseudo",
+          "pseudo": ":hover",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#111111",
+      "targets": [
+        {
+          "selector": "#hiring-card",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": "#right-section",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

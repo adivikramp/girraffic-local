@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CTA | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+      html, body {
+        width: 100%; height: 100%;
+        overflow: hidden;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .cta-card {
+        position: relative;
+        width: 100%; height: 100%;
+        background: #122a25;
+        color: #fff;
+        overflow: hidden;
+        isolation: isolate;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 1.3rem;
+        padding: 4.5rem;
+      }
+
+      .cta-card::after {
+        content: "";
+        position: absolute; inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+        z-index: 5;
+      }
+
+      .dots {
+        position: absolute; inset: 0; z-index: 0;
+        background-image: radial-gradient(rgba(255,255,255,0.07) 1.5px, transparent 1.5px);
+        background-size: 26px 26px;
+        -webkit-mask-image: radial-gradient(circle at 50% 50%, #000, transparent 78%);
+        mask-image: radial-gradient(circle at 50% 50%, #000, transparent 78%);
+        pointer-events: none;
+      }
+
+      .frame {
+        position: absolute; inset: 1.75rem; z-index: 1;
+        border: 1.5px dashed rgba(255,255,255,0.16);
+        border-radius: 1.5rem;
+        pointer-events: none;
+      }
+
+      .cta-card > *:not(.dots):not(.frame):not(.sticker) { position: relative; z-index: 2; }
+
+      .sticker {
+        position: absolute; top: 2.5rem; right: 2.5rem; z-index: 4;
+        transform: rotate(7deg);
+        background: #ff6b00; color: #0b2b26;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 0.78rem; letter-spacing: 0.1em;
+        padding: 0.5rem 0.9rem; border-radius: 0.6rem;
+      }
+
+      .eyebrow {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.8rem; font-weight: 600;
+        letter-spacing: 0.2em; text-transform: uppercase;
+        color: #ff6b00;
+      }
+
+      .cta-head {
+        font-size: 3.6rem; font-weight: 800;
+        letter-spacing: -0.03em; line-height: 1.0;
+        text-wrap: balance;
+      }
+
+      .cta-sub {
+        font-size: 1.15rem;
+        color: rgba(255, 255, 255, 0.7);
+        max-width: 34rem;
+      }
+
+      .feats {
+        display: flex; flex-wrap: wrap; gap: 0.6rem;
+        justify-content: center;
+        margin-top: 0.25rem;
+      }
+
+      .feat {
+        display: inline-flex; align-items: center; gap: 0.4rem;
+        padding: 0.45rem 0.95rem;
+        border: 1px solid rgba(255,255,255,0.16);
+        border-radius: 9999px;
+        font-size: 0.82rem; font-weight: 600;
+        color: rgba(255, 255, 255, 0.85);
+      }
+
+      .feat::before {
+        content: "✓";
+        color: #ff6b00; font-weight: 800;
+      }
+
+      .cta-btn {
+        margin-top: 0.5rem;
+        background: #ff6b00; color: #0b2b26;
+        border: none;
+        padding: 1rem 2.4rem;
+        border-radius: 9999px;
+        font-family: inherit; font-weight: 800; font-size: 1.05rem;
+        cursor: pointer; transition: transform 0.2s;
+      }
+
+      .cta-btn:hover { transform: translateY(-2px); }
+
+      .trust {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.78rem; letter-spacing: 0.04em;
+        color: rgba(255, 255, 255, 0.45);
+      }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .cta-head { font-size: 4.2rem; }
+        .cta-sub { font-size: 1.3rem; }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .cta-card { gap: 1.75rem; padding: 5rem 4rem; }
+        .eyebrow { font-size: 1.1rem; }
+        .cta-head { font-size: 5.5rem; }
+        .cta-sub { font-size: 1.6rem; max-width: 100%; }
+        .feat { font-size: 1.1rem; padding: 0.6rem 1.3rem; }
+        .cta-btn { font-size: 1.5rem; padding: 1.3rem 3rem; }
+        .trust { font-size: 1.1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cta-card">
+      <div class="dots"></div>
+      <div class="frame"></div>
+      <div class="sticker">EST. 2026</div>
+      <p class="eyebrow">Get started</p>
+      <h2 class="cta-head">Start your business</h2>
+      <p class="cta-sub">we ensure the world's future</p>
+      <div class="feats">
+        <span class="feat" id="feat-1">No code</span>
+        <span class="feat" id="feat-2">5-min setup</span>
+        <span class="feat" id="feat-3">Cancel anytime</span>
+      </div>
+      <button class="cta-btn">REGISTER NOW</button>
+      <p class="trust">Trusted by 10,000+ teams worldwide</p>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>

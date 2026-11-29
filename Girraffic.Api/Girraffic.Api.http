@@ -1,0 +1,6 @@
+@Girraffic.Api_HostAddress = http://localhost:5287
+
+GET {{Girraffic.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

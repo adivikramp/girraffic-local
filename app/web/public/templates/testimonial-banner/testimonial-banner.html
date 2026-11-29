@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimonial | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+      html, body {
+        width: 100%; height: 100%;
+        overflow: hidden;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .testi {
+        position: relative;
+        width: 100%; height: 100%;
+        background: #0f172a;
+        color: #fff;
+        overflow: hidden;
+        isolation: isolate;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 1.1rem;
+        padding: 4rem 5rem;
+      }
+
+      .testi::after {
+        content: "";
+        position: absolute; inset: 0; z-index: 5;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+      }
+
+      .grid-bg {
+        position: absolute; inset: 0; z-index: 0;
+        background-image:
+          linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+        background-size: 42px 42px;
+        -webkit-mask-image: radial-gradient(circle at 50% 50%, #000, transparent 82%);
+        mask-image: radial-gradient(circle at 50% 50%, #000, transparent 82%);
+        pointer-events: none;
+      }
+
+      .testi > *:not(.grid-bg):not(.sticker) { position: relative; z-index: 2; }
+
+      .sticker {
+        position: absolute; top: 2.5rem; right: 2.5rem; z-index: 3;
+        transform: rotate(8deg);
+        background: #ffb300; color: #1a1207;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 0.78rem; letter-spacing: 0.06em;
+        padding: 0.5rem 0.9rem; border-radius: 0.6rem;
+      }
+
+      .quote-icon { font-size: 4.5rem; font-weight: 800; line-height: 0.5; color: #ff6b00; }
+
+      .stars { color: #ffb300; font-size: 1.1rem; letter-spacing: 0.15em; }
+
+      .quote {
+        font-size: 1.6rem; line-height: 1.4; font-weight: 500;
+        color: rgba(255, 255, 255, 0.92); max-width: 42rem;
+      }
+
+      .avatar {
+        width: 4rem; height: 4rem;
+        margin-top: 0.4rem;
+        background: #ff6b00; color: #000;
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        font-weight: 800; font-size: 1.2rem;
+      }
+
+      .name { font-weight: 800; font-size: 1.15rem; }
+      .title {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.82rem; letter-spacing: 0.04em;
+        color: #ffae70;
+      }
+      .company {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.72rem; letter-spacing: 0.06em;
+        color: rgba(255,255,255,0.4); text-transform: uppercase;
+      }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .quote { font-size: 1.9rem; max-width: 100%; }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .testi { gap: 1.6rem; padding: 5rem 4rem; }
+        .quote-icon { font-size: 6rem; }
+        .stars { font-size: 1.5rem; }
+        .quote { font-size: 2.5rem; max-width: 100%; }
+        .avatar { width: 5.5rem; height: 5.5rem; font-size: 1.6rem; }
+        .name { font-size: 1.6rem; }
+        .title { font-size: 1.15rem; }
+        .company { font-size: 1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="testi">
+      <div class="grid-bg"></div>
+      <div class="sticker">★ 5.0</div>
+      <div class="stars">★★★★★</div>
+      <div class="quote-icon">&ldquo;</div>
+      <p class="quote">Giraffic completely transformed our digital presence. The team is absolute magic.</p>
+      <div class="avatar">JL</div>
+      <div class="name">Jamie Lin</div>
+      <div class="title">Creative Director</div>
+      <div class="company">Acme Studios</div>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>

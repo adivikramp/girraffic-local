@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concert Series | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+      html, body {
+        width: 100%; height: 100%;
+        overflow: hidden;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .concert {
+        position: relative;
+        width: 100%; height: 100%;
+        background: #0b0814;
+        color: #fff;
+        overflow: hidden;
+        isolation: isolate;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 1.2rem;
+        padding: 4.5rem;
+      }
+
+      .concert::after {
+        content: "";
+        position: absolute; inset: 0; z-index: 5;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.06;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+      }
+
+      .grid-bg {
+        position: absolute; inset: 0; z-index: 0;
+        background-image:
+          linear-gradient(rgba(124,58,237,0.12) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(124,58,237,0.12) 1px, transparent 1px);
+        background-size: 44px 44px;
+        -webkit-mask-image: radial-gradient(circle at 50% 45%, #000, transparent 80%);
+        mask-image: radial-gradient(circle at 50% 45%, #000, transparent 80%);
+        pointer-events: none;
+      }
+
+      .concert > *:not(.grid-bg):not(.sticker) { position: relative; z-index: 2; }
+
+      .sticker {
+        position: absolute; top: 2.5rem; left: 2.5rem; z-index: 4;
+        transform: rotate(-8deg);
+        background: #7c3aed; color: #fff;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 0.75rem; letter-spacing: 0.1em;
+        padding: 0.5rem 0.9rem; border-radius: 0.6rem;
+      }
+
+      .badge {
+        display: inline-flex; align-items: center; gap: 0.5rem;
+        padding: 0.5rem 1.1rem;
+        border: 1px solid rgba(255, 107, 0, 0.35);
+        border-radius: 9999px;
+        background: rgba(255, 107, 0, 0.08);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.75rem; font-weight: 600;
+        letter-spacing: 0.18em; text-transform: uppercase;
+        color: #ff6b00;
+      }
+
+      .badge::before {
+        content: ""; width: 0.5rem; height: 0.5rem;
+        border-radius: 50%; background: #ff6b00;
+      }
+
+      .eq { display: flex; gap: 5px; align-items: flex-end; height: 2.4rem; }
+      .eq i {
+        width: 6px; border-radius: 3px; background: #ff6b00;
+        animation: eq 0.9s ease-in-out infinite alternate;
+      }
+      .eq i:nth-child(1) { height: 40%; animation-delay: -0.2s; }
+      .eq i:nth-child(2) { height: 90%; animation-delay: -0.5s; }
+      .eq i:nth-child(3) { height: 60%; animation-delay: -0.1s; }
+      .eq i:nth-child(4) { height: 100%; animation-delay: -0.4s; }
+      .eq i:nth-child(5) { height: 50%; animation-delay: -0.7s; }
+      .eq i:nth-child(6) { height: 80%; animation-delay: -0.3s; }
+      @keyframes eq { from { transform: scaleY(0.4); } to { transform: scaleY(1); } }
+
+      .concert-title {
+        font-size: 4rem; font-weight: 800;
+        letter-spacing: -0.02em; line-height: 0.95;
+        color: #ff6b00; text-wrap: balance;
+      }
+
+      .lineup { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+      .artist {
+        padding: 0.4rem 0.95rem;
+        border: 1px solid rgba(255,255,255,0.18);
+        border-radius: 9999px;
+        font-size: 0.85rem; font-weight: 600;
+        color: rgba(255,255,255,0.88);
+      }
+
+      .concert-date {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 1rem; letter-spacing: 0.08em;
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .bottom { display: flex; align-items: center; gap: 1rem; margin-top: 0.3rem; }
+
+      .price {
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 0.95rem;
+        color: #fff;
+      }
+
+      .tickets-btn {
+        background: #ff6b00; color: #0b0810;
+        border: none; padding: 1rem 2.4rem;
+        border-radius: 9999px;
+        font-family: inherit; font-weight: 800; font-size: 1.05rem;
+        cursor: pointer; transition: transform 0.2s;
+      }
+
+      .tickets-btn:hover { transform: translateY(-2px); }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .concert-title { font-size: 4.75rem; }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .concert { gap: 1.75rem; padding: 5rem 4rem; }
+        .badge { font-size: 1rem; padding: 0.7rem 1.5rem; }
+        .eq { height: 3.5rem; }
+        .concert-title { font-size: 6.5rem; }
+        .artist { font-size: 1.1rem; padding: 0.6rem 1.3rem; }
+        .concert-date { font-size: 1.4rem; }
+        .bottom { flex-direction: column; gap: 1.25rem; }
+        .price { font-size: 1.3rem; }
+        .tickets-btn { font-size: 1.5rem; padding: 1.3rem 3rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="concert">
+      <div class="grid-bg"></div>
+      <div class="sticker">ALL AGES</div>
+      <span class="badge">Live music</span>
+      <div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h1 class="concert-title">CONCERT SERIES</h1>
+      <div class="lineup">
+        <span class="artist" id="artist-1">The Nocturnes</span>
+        <span class="artist" id="artist-2">Violet Static</span>
+        <span class="artist" id="artist-3">Midnight Echo</span>
+      </div>
+      <p class="concert-date">LIVE · OCT 2-18 · SF</p>
+      <div class="bottom">
+        <span class="price">From $45</span>
+        <button class="tickets-btn">GET TICKETS</button>
+      </div>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>

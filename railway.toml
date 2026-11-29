@@ -1,0 +1,23 @@
+# =============================================================================
+#  railway.toml — Girraffic API service
+#  Tells Railway how to build and deploy the .NET Web API.
+#  Docs: https://docs.railway.app/reference/config-as-code
+# =============================================================================
+
+[build]
+# Use our custom multi-stage Dockerfile at the repo root
+builder       = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Railway injects PORT; the Dockerfile CMD forwards it to ASP.NET Core.
+# Override this only if you add a custom entrypoint script.
+
+# Health check — Railway marks the deploy as healthy once this path returns 2xx.
+# Add a /health endpoint to your API (e.g. app.MapHealthChecks("/health")).
+healthcheckPath    = "/health"
+healthcheckTimeout = 300          # seconds to wait before marking unhealthy
+
+# Restart policy — retry up to 10 times on crash before alerting
+restartPolicyType       = "ON_FAILURE"
+restartPolicyMaxRetries = 10

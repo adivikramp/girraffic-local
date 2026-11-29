@@ -1,0 +1,172 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --breakpoint-3xl: 120rem;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-body: var(--body);
+  --font-sans: var(--font-hanken);
+  --font-heading: var(--font-bricolage);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 1.5);
+  --radius-lg: calc(var(--radius) * 2);
+  --radius-xl: calc(var(--radius) * 3);
+  --radius-2xl: calc(var(--radius) * 4);
+  --radius-3xl: calc(var(--radius) * 5);
+  --radius-4xl: 9999px;
+}
+
+:root {
+  --background: #f9f9f7;
+  --foreground: #1a1a1a;
+  --body: #5a5a5a;
+
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+
+  --primary: #fb923c;
+  --primary-foreground: #ffffff;
+
+  --secondary: #d9f9b1;
+  --secondary-foreground: #0d2000;
+
+  --muted: #eeeeec;
+  --muted-foreground: #6b7280;
+
+  --accent: #d9f9b1;
+  --accent-foreground: #0d2000;
+
+  --destructive: #f87171;
+
+  --border: #e5e5e1;
+  --input: #e5e5e1;
+  --ring: #fb923c;
+
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: #1a1a1a;
+  --foreground: #f9f9f7;
+  --body: #9a9898;
+
+  --card: #242424;
+  --card-foreground: #f9f9f7;
+
+  --popover: #242424;
+  --popover-foreground: #f9f9f7;
+
+  --primary: #fb923c;
+  --primary-foreground: #ffffff;
+
+  --secondary: #2c5007;
+  --secondary-foreground: #d9f9b1;
+
+  --muted: #2a2a2a;
+  --muted-foreground: #9a9898;
+
+  --accent: #2c5007;
+  --accent-foreground: #d9f9b1;
+
+  --destructive: #f87171;
+
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #fb923c;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/*
+Homepage
+*/
+@utility full-bleed {
+  @apply -mx-8 w-[calc(100%+4rem)] sm:-mx-16 sm:w-[calc(100%+8rem)] md:-mx-24 md:w-[calc(100%+12rem)] lg:-mx-32 lg:w-[calc(100%+16rem)];
+}
+
+/*
+Hero
+*/
+@utility hero-grid {
+  @apply absolute inset-0 grid auto-rows-[120px] grid-cols-3 gap-2 p-2 sm:auto-rows-[140px] sm:grid-cols-4 md:auto-rows-[155px] md:grid-cols-5 lg:grid-cols-7;
+}
+
+@utility hero-card {
+  @apply flex flex-col gap-6 rounded-3xl border-4 border-black bg-white p-6 shadow-[10px_10px_0px_0px_#000] sm:gap-8 sm:p-10 md:p-14;
+}
+
+/*
+Footer
+*/
+@utility footer-shell {
+  @apply full-bleed -my-2 mt-12 rounded-t-2xl bg-primary px-6 pt-14 pb-8 sm:mt-16 sm:px-10 sm:pt-20 md:pt-24 lg:px-16;
+}
+
+/*
+Account
+*/
+@utility account-card {
+  @apply rounded-2xl border-2 border-foreground bg-card;
+  box-shadow: 6px 6px 0px 0px #000;
+}
+
+@utility account-card-danger {
+  @apply rounded-2xl border-2 border-destructive bg-card;
+  box-shadow: 6px 6px 0px 0px #000;
+}
+
+/*
+Templates Gallery
+*/
+@utility gallery-shell {
+  @apply -mx-4 mt-6 border-2 border-foreground bg-secondary/30 p-4 shadow-[6px_6px_0px_0px_#000] sm:mt-8 sm:p-6 sm:-mx-12 md:p-10 md:-mx-20 lg:-mx-28;
+}
+
+@utility gallery-badge {
+  @apply w-fit rounded-full border-2 border-foreground bg-primary px-2.5 py-0.5 font-bold text-[10px] text-white uppercase tracking-wider shadow-[2px_2px_0px_0px_#000] sm:px-3 sm:py-1 sm:text-xs;
+}
+
+@utility gallery-count {
+  @apply flex w-max shrink-0 items-center gap-2 rounded-2xl border-2 border-foreground bg-card px-3 py-2 shadow-[3px_3px_0px_0px_#000] sm:px-4 sm:py-3;
+}
+
+@utility template-card-shell {
+  @apply flex h-full flex-col overflow-hidden border-2 border-foreground bg-card shadow-[5px_5px_0px_0px_#000] transition-all group-hover:translate-x-1 group-hover:translate-y-1 group-hover:shadow-none;
+}
+
+@utility template-card-tag {
+  @apply absolute top-2.5 left-2.5 rounded-full border-2 border-foreground bg-secondary px-2 py-0.5 font-bold text-[9px] text-secondary-foreground uppercase tracking-wide shadow-[2px_2px_0px_0px_#000] sm:top-3 sm:left-3 sm:px-2.5 sm:text-[10px];
+}

@@ -1,0 +1,247 @@
+{
+  "id": "call-to-action",
+  "name": "Call to Action Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "EST. 2026",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#0B2B26",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "eyebrow",
+      "label": "Eyebrow",
+      "type": "text",
+      "default": "Get started",
+      "targets": [
+        {
+          "selector": ".eyebrow",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".eyebrow",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "headline",
+      "label": "Headline",
+      "type": "text",
+      "default": "Start your business",
+      "targets": [
+        {
+          "selector": ".cta-head",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".cta-head",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "subtext",
+      "label": "Subtext",
+      "type": "text",
+      "default": "we ensure the world's future",
+      "targets": [
+        {
+          "selector": ".cta-sub",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#CFE3DE",
+        "targets": [
+          {
+            "selector": ".cta-sub",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "feature1",
+      "label": "Feature 1",
+      "type": "text",
+      "default": "No code",
+      "targets": [
+        {
+          "selector": "#feat-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#E6E6E6",
+        "targets": [
+          {
+            "selector": "#feat-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "feature2",
+      "label": "Feature 2",
+      "type": "text",
+      "default": "5-min setup",
+      "targets": [
+        {
+          "selector": "#feat-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#E6E6E6",
+        "targets": [
+          {
+            "selector": "#feat-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "feature3",
+      "label": "Feature 3",
+      "type": "text",
+      "default": "Cancel anytime",
+      "targets": [
+        {
+          "selector": "#feat-3",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#E6E6E6",
+        "targets": [
+          {
+            "selector": "#feat-3",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ctaText",
+      "label": "Button Text",
+      "type": "text",
+      "default": "REGISTER NOW",
+      "targets": [
+        {
+          "selector": ".cta-btn",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#0B2B26",
+        "targets": [
+          {
+            "selector": ".cta-btn",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "trustText",
+      "label": "Trust Line",
+      "type": "text",
+      "default": "Trusted by 10,000+ teams worldwide",
+      "targets": [
+        {
+          "selector": ".trust",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#73807C",
+        "targets": [
+          {
+            "selector": ".trust",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".cta-btn",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#122A25",
+      "targets": [
+        {
+          "selector": ".cta-card",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

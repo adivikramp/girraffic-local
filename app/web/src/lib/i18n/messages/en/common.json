@@ -1,0 +1,29 @@
+{
+  "cta": {
+    "joinWaitlist": "Join Waitlist"
+  },
+  "nav": {
+    "toggleMenu": "Toggle menu",
+    "closeMenu": "Close menu",
+    "links": {
+      "/templates": "Templates",
+      "/projects": "Projects",
+      "/dashboard": "Dashboard"
+    }
+  },
+  "footer": {
+    "heading": "Ready to Automate Your Visuals?",
+    "subheading": "Be the first to know when we launch. Join the waitlist.",
+    "copyright": "© 2026 girraffic. All rights reserved.",
+    "suggestionTitle": "Have a suggestion?",
+    "suggestionBody": "Tell us what would make Girraffic better.",
+    "suggestionEmailPlaceholder": "you@email.com",
+    "suggestionPlaceholder": "Your suggestion...",
+    "suggestionSubmit": "Send suggestion",
+    "suggestionSending": "Sending...",
+    "suggestionSuccess": "Thanks! We got your suggestion.",
+    "suggestionError": "Something went wrong. Please try again.",
+    "contactPrompt": "Or reach us directly at",
+    "contactEmail": "team@girraffic.com"
+  }
+}

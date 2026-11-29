@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "settings": "Settings",
+    "subscription": "Subscription",
+    "invoices": "Invoices",
+    "security": "Security",
+    "contact": "Contact us",
+    "docs": "Docs"
+  },
+  "panels": {
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Your profile details and account."
+    },
+    "subscription": {
+      "title": "Subscription",
+      "subtitle": "Choose the plan that fits your workflow."
+    },
+    "invoices": {
+      "title": "Invoices",
+      "subtitle": "Download receipts for your payments."
+    },
+    "security": {
+      "title": "Security",
+      "subtitle": "Manage your password."
+    },
+    "contact": {
+      "title": "Contact us",
+      "subtitle": "We usually reply within a day."
+    },
+    "docs": {
+      "title": "Docs",
+      "subtitle": "Guides and references for Girraffic."
+    }
+  },
+  "settings": {
+    "accountFallback": "Your account",
+    "profile": {
+      "title": "Profile",
+      "description": "Update the name shown across Girraffic.",
+      "nameLabel": "Name",
+      "namePlaceholder": "Alex Rivera",
+      "save": "Save changes",
+      "saving": "Saving..."
+    },
+    "password": {
+      "title": "Password",
+      "description": "We'll email you a secure link to set a new password. The link expires shortly.",
+      "send": "Email me a reset link",
+      "sending": "Sending link...",
+      "sentMessage": "Reset link sent to <b>{email}</b>. Check your inbox."
+    },
+    "danger": {
+      "title": "Delete account",
+      "description": "Permanently delete your account and all its data.",
+      "deleteButton": "Delete account",
+      "confirmPrompt": "This is permanent. All your data will be deleted. Are you sure?",
+      "confirm": "Yes, delete my account",
+      "deleting": "Deleting...",
+      "cancel": "Cancel"
+    }
+  },
+  "subscription": {
+    "currentBadge": "Current",
+    "popularBadge": "Most popular",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "tagline": "For trying things out",
+        "cta": "Current plan",
+        "features": [
+          "50 images / month",
+          "1 project & API key",
+          "All starter templates",
+          "PNG & JPG output",
+          "Community support",
+          "Girraffic watermark"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "tagline": "For solo creators & developers",
+        "cta": "Upgrade to Pro",
+        "features": [
+          "2,000 images / month",
+          "5 projects & API keys",
+          "All templates",
+          "Full REST API + signed URLs",
+          "No watermark",
+          "Priority email support"
+        ]
+      },
+      "team": {
+        "name": "Team",
+        "tagline": "For teams shipping at scale",
+        "cta": "Upgrade to Team",
+        "features": [
+          "15,000 images / month",
+          "Unlimited projects & keys",
+          "Custom & branded templates",
+          "Higher rate limits",
+          "No watermark",
+          "Priority support + Slack"
+        ]
+      }
+    }
+  },
+  "invoices": {
+    "emptyTitle": "No invoices yet",
+    "emptyBody": "Once you're on a paid plan, your receipts will show up here."
+  }
+}

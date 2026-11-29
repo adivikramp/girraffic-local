@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Listicle | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+      html, body {
+        width: 100%; height: 100%;
+        overflow: hidden;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .listicle {
+        position: relative;
+        width: 100%; height: 100%;
+        background: #0c0b0b;
+        color: #fff;
+        overflow: hidden;
+        isolation: isolate;
+      }
+
+      .listicle::after {
+        content: "";
+        position: absolute; inset: 0; z-index: 5;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+      }
+
+      .stripe {
+        position: absolute; top: 0; right: 0; bottom: 0; z-index: 0;
+        width: 40%;
+        background-image: repeating-linear-gradient(
+          -45deg, rgba(255,107,0,0.05) 0 2px, transparent 2px 16px
+        );
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000);
+        mask-image: linear-gradient(90deg, transparent, #000);
+        pointer-events: none;
+      }
+
+      .sticker {
+        position: absolute; top: 2.5rem; right: 2.5rem; z-index: 3;
+        transform: rotate(8deg);
+        background: #ec4899; color: #fff;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 0.75rem; letter-spacing: 0.1em;
+        padding: 0.5rem 0.9rem; border-radius: 0.6rem;
+      }
+
+      .inner {
+        position: relative; z-index: 2;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1.4rem;
+        padding: 4rem 4.5rem;
+      }
+
+      h2 {
+        font-size: 2.8rem; font-weight: 800;
+        letter-spacing: -0.02em;
+        border-left: 5px solid #ff6b00;
+        padding-left: 1.1rem;
+      }
+
+      h2::after {
+        content: ""; display: block;
+        width: 3.5rem; height: 5px; border-radius: 3px;
+        background: #ff6b00; margin: 0.7rem 0 0 1.1rem;
+      }
+
+      .subtitle {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.85rem; letter-spacing: 0.06em;
+        color: rgba(255, 255, 255, 0.55);
+        text-transform: uppercase;
+      }
+
+      ul { list-style: none; display: flex; flex-direction: column; gap: 0.85rem; }
+
+      li { display: flex; align-items: center; gap: 1rem; font-size: 1.3rem; font-weight: 500; }
+
+      .num {
+        flex-shrink: 0;
+        width: 2.4rem; height: 2.4rem;
+        background: #ff6b00; color: #fff;
+        border-radius: 0.7rem;
+        transform: rotate(-6deg);
+        display: inline-flex; align-items: center; justify-content: center;
+        font-weight: 800; font-size: 0.95rem;
+      }
+
+      .foot-text {
+        margin-top: 0.5rem;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.8rem; letter-spacing: 0.04em;
+        color: rgba(255, 255, 255, 0.4);
+      }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .inner { gap: 1.6rem; padding: 4.5rem; }
+        h2 { font-size: 3.2rem; }
+        li { font-size: 1.5rem; }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .inner { gap: 2rem; padding: 5rem 4rem; }
+        h2 { font-size: 4rem; }
+        .subtitle { font-size: 1.1rem; }
+        ul { gap: 1.4rem; }
+        li { font-size: 1.9rem; }
+        .num { width: 2.8rem; height: 2.8rem; font-size: 1.1rem; }
+        .foot-text { font-size: 1.05rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="listicle">
+      <div class="stripe"></div>
+      <div class="sticker">HOT LIST</div>
+      <div class="inner">
+        <h2>5 Design Trends 2026</h2>
+        <div class="subtitle">The shifts shaping next year</div>
+        <ul>
+          <li><span class="num">1</span><span class="item-text">Bold neo-brutalism</span></li>
+          <li><span class="num">2</span><span class="item-text">Kinetic typography</span></li>
+          <li><span class="num">3</span><span class="item-text">Organic gradients</span></li>
+          <li><span class="num">4</span><span class="item-text">3D surrealism</span></li>
+          <li><span class="num">5</span><span class="item-text">Maximalist grids</span></li>
+        </ul>
+        <div class="foot-text">girraffic.com/blog · 4 min read</div>
+      </div>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>

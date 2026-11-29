@@ -1,0 +1,312 @@
+{
+  "id": "new-arrival",
+  "name": "New Arrival Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "JUST DROPPED",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "watermark",
+      "label": "Watermark",
+      "type": "text",
+      "default": "NEW",
+      "targets": [
+        {
+          "selector": ".wm",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "burstText",
+      "label": "Save Burst",
+      "type": "text",
+      "default": "SAVE 20%",
+      "targets": [
+        {
+          "selector": ".burst",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".burst",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "badgeText",
+      "label": "Badge Text",
+      "type": "text",
+      "default": "NEW LAUNCH",
+      "targets": [
+        {
+          "selector": ".chip",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".chip",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "headline",
+      "label": "Headline",
+      "type": "textarea",
+      "default": "INNOVATION IS A MINDSET",
+      "targets": [
+        {
+          "selector": "h4",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": "h4",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "tagline",
+      "label": "Tagline",
+      "type": "text",
+      "default": "Crafted for the way you create - every single day.",
+      "targets": [
+        {
+          "selector": ".tagline",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": ".tagline",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "oldPrice",
+      "label": "Old Price",
+      "type": "text",
+      "default": "$10.00",
+      "targets": [
+        {
+          "selector": ".old-price",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#666666",
+        "targets": [
+          {
+            "selector": ".old-price",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "price",
+      "label": "Price",
+      "type": "text",
+      "default": "$8.00",
+      "targets": [
+        {
+          "selector": ".price",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".price",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "feature1",
+      "label": "Feature 1",
+      "type": "text",
+      "default": "Free shipping",
+      "targets": [
+        {
+          "selector": "#feat-1",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#D1D1D1",
+        "targets": [
+          {
+            "selector": "#feat-1",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "feature2",
+      "label": "Feature 2",
+      "type": "text",
+      "default": "2-year warranty",
+      "targets": [
+        {
+          "selector": "#feat-2",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#D1D1D1",
+        "targets": [
+          {
+            "selector": "#feat-2",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ctaText",
+      "label": "Button Text",
+      "type": "text",
+      "default": "SHOP NOW",
+      "targets": [
+        {
+          "selector": ".shop",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".shop",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "burstBgColor",
+      "label": "Save Burst Background",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".burst",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".chip",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": ".price",
+          "type": "style",
+          "property": "color"
+        }
+      ]
+    },
+    {
+      "key": "buttonBgColor",
+      "label": "Button Background",
+      "type": "color",
+      "default": "#FFFFFF",
+      "targets": [
+        {
+          "selector": ".shop",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0E0C0A",
+      "targets": [
+        {
+          "selector": ".new-card",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

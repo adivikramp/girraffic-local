@@ -1,0 +1,292 @@
+{
+  "id": "editorial-og",
+  "name": "Editorial OG Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "blogTag",
+      "label": "Blog Tag",
+      "type": "text",
+      "default": "BLOG POST: ENGAGEMENT",
+      "targets": [
+        {
+          "selector": ".tag",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".tag",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "headline",
+      "label": "Headline",
+      "type": "text",
+      "default": "THE FUTURE OF",
+      "targets": [
+        {
+          "selector": ".headline-main",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".headline-main",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "highlightWord",
+      "label": "Highlight Word",
+      "type": "text",
+      "default": "DIGITAL DESIGN",
+      "targets": [
+        {
+          "selector": ".highlight",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".highlight",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "authorName",
+      "label": "Author Name",
+      "type": "text",
+      "default": "Editorial Team",
+      "targets": [
+        {
+          "selector": ".meta span:first-child",
+          "type": "text",
+          "transform": "stripIcon"
+        }
+      ],
+      "color": {
+        "default": "#B3B3B3",
+        "targets": [
+          {
+            "selector": ".meta span:first-child",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "text",
+      "default": "26 OCT",
+      "targets": [
+        {
+          "selector": ".meta span:last-child",
+          "type": "text",
+          "transform": "stripIcon"
+        }
+      ],
+      "color": {
+        "default": "#B3B3B3",
+        "targets": [
+          {
+            "selector": ".meta span:last-child",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "excerpt",
+      "label": "Excerpt",
+      "type": "textarea",
+      "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "targets": [
+        {
+          "selector": ".excerpt",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#A8A8A8",
+        "targets": [
+          {
+            "selector": ".excerpt",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "readTime",
+      "label": "Read Time",
+      "type": "text",
+      "default": "5 min read",
+      "targets": [
+        {
+          "selector": ".readtime",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#737373",
+        "targets": [
+          {
+            "selector": ".readtime",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "authorInitial",
+      "label": "Author Initial",
+      "type": "text",
+      "default": "E",
+      "targets": [
+        {
+          "selector": ".avatar",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#0C0B0B",
+        "targets": [
+          {
+            "selector": ".avatar",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "readMoreText",
+      "label": "Read More Button",
+      "type": "text",
+      "default": "READ MORE",
+      "targets": [
+        {
+          "selector": ".readmore",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".readmore",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "footerMark",
+      "label": "Footer Wordmark",
+      "type": "text",
+      "default": "GIRRAFFIC · INSIGHTS",
+      "targets": [
+        {
+          "selector": ".footer-mark",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#8C8C8C",
+        "targets": [
+          {
+            "selector": ".footer-mark",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "eventAlert",
+      "label": "Event Alert Text",
+      "type": "text",
+      "default": "EVENT ALERT: ANNUAL SUMMIT",
+      "targets": [
+        {
+          "selector": ".date-badge",
+          "type": "text",
+          "transform": "stripIcon"
+        }
+      ],
+      "color": {
+        "default": "#B3B3B3",
+        "targets": [
+          {
+            "selector": ".date-badge",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".editorial",
+          "type": "style",
+          "property": "borderLeftColor"
+        },
+        {
+          "selector": ".avatar",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": "#quote-mark",
+          "type": "style",
+          "property": "color",
+          "alpha": 0.1
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0C0B0B",
+      "targets": [
+        {
+          "selector": ".editorial",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

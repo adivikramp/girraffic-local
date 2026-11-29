@@ -1,0 +1,142 @@
+{
+  "id": "quote-card",
+  "name": "Quote Card Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "sticker",
+      "label": "Sticker",
+      "type": "text",
+      "default": "WORDS",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFF1E0",
+        "targets": [
+          {
+            "selector": ".sticker",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "quoteText",
+      "label": "Quote Text",
+      "type": "textarea",
+      "default": "Design is not just what it looks like. Design is how it works.",
+      "targets": [
+        {
+          "selector": ".quote-card p",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#231F1B",
+        "targets": [
+          {
+            "selector": ".quote-card p",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "attribution",
+      "label": "Attribution",
+      "type": "text",
+      "default": "Giraffic Studio",
+      "targets": [
+        {
+          "selector": ".attrib-name",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#231F1B",
+        "targets": [
+          {
+            "selector": ".attrib",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "attributionRole",
+      "label": "Attribution Role",
+      "type": "text",
+      "default": "Design & Brand Studio",
+      "targets": [
+        {
+          "selector": ".attrib-role",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#6E655E",
+        "targets": [
+          {
+            "selector": ".attrib-role",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stickerBgColor",
+      "label": "Sticker Background",
+      "type": "color",
+      "default": "#231F1B",
+      "targets": [
+        {
+          "selector": ".sticker",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".q-mark",
+          "type": "style",
+          "property": "color"
+        },
+        {
+          "selector": ".rule",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#FFF1E0",
+      "targets": [
+        {
+          "selector": ".quote-card",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    }
+  ]
+}

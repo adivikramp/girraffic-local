@@ -1,0 +1,283 @@
+{
+  "id": "the-summit",
+  "name": "The Summit Banner",
+  "dimensions": {
+    "width": 1200,
+    "height": 627
+  },
+  "fields": [
+    {
+      "key": "suptitle",
+      "label": "Suptitle",
+      "type": "text",
+      "default": "ANNUAL GLOBAL SUMMIT",
+      "targets": [
+        {
+          "selector": ".suptitle",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".suptitle",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "mainTitle",
+      "label": "Main Title",
+      "type": "text",
+      "default": "THE SUMMIT",
+      "targets": [
+        {
+          "selector": ".title-main",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FFFFFF",
+        "targets": [
+          {
+            "selector": ".title-main",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "subtitle",
+      "label": "Subtitle",
+      "type": "text",
+      "default": "2026 EDITION",
+      "targets": [
+        {
+          "selector": ".edition",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": ".edition",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat1Num",
+      "label": "Stat 1 Number",
+      "type": "text",
+      "default": "50+",
+      "targets": [
+        {
+          "selector": "#stat1-num",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": "#stat1-num",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat1Label",
+      "label": "Stat 1 Label",
+      "type": "text",
+      "default": "Speakers",
+      "targets": [
+        {
+          "selector": "#stat1-label",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": "#stat1-label",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat2Num",
+      "label": "Stat 2 Number",
+      "type": "text",
+      "default": "3",
+      "targets": [
+        {
+          "selector": "#stat2-num",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": "#stat2-num",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat2Label",
+      "label": "Stat 2 Label",
+      "type": "text",
+      "default": "Days",
+      "targets": [
+        {
+          "selector": "#stat2-label",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": "#stat2-label",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat3Num",
+      "label": "Stat 3 Number",
+      "type": "text",
+      "default": "20",
+      "targets": [
+        {
+          "selector": "#stat3-num",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#FF6B00",
+        "targets": [
+          {
+            "selector": "#stat3-num",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "stat3Label",
+      "label": "Stat 3 Label",
+      "type": "text",
+      "default": "Countries",
+      "targets": [
+        {
+          "selector": "#stat3-label",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#999999",
+        "targets": [
+          {
+            "selector": "#stat3-label",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "locationDate",
+      "label": "Location & Date",
+      "type": "text",
+      "default": "San Francisco · OCT 26-28",
+      "targets": [
+        {
+          "selector": ".date",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#CCCCCC",
+        "targets": [
+          {
+            "selector": ".date",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ctaText",
+      "label": "Button Text",
+      "type": "text",
+      "default": "REGISTER NOW",
+      "targets": [
+        {
+          "selector": ".register",
+          "type": "text"
+        }
+      ],
+      "color": {
+        "default": "#000000",
+        "targets": [
+          {
+            "selector": ".register",
+            "type": "style",
+            "property": "color"
+          }
+        ]
+      }
+    },
+    {
+      "key": "brandColor",
+      "label": "Brand Color",
+      "type": "color",
+      "default": "#FF6B00",
+      "targets": [
+        {
+          "selector": ".divider",
+          "type": "style",
+          "property": "backgroundColor"
+        },
+        {
+          "selector": ".register",
+          "type": "style",
+          "property": "backgroundColor"
+        }
+      ]
+    },
+    {
+      "key": "bgColor",
+      "label": "Background Color",
+      "type": "color",
+      "default": "#0F172A",
+      "targets": [
+        {
+          "selector": ".summit",
+          "type": "style",
+          "property": "background"
+        }
+      ]
+    }
+  ]
+}

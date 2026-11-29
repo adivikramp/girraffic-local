@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Showcase | Giraffic</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <style>
+      *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+      html, body {
+        width: 100%; height: 100%;
+        overflow: hidden;
+        font-family: "Bricolage Grotesque", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .showcase {
+        position: relative;
+        width: 100%; height: 100%;
+        background: #12100e;
+        color: #fff;
+        overflow: hidden;
+        isolation: isolate;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 3rem;
+        padding: 4rem 4.5rem;
+      }
+
+      .showcase::after {
+        content: "";
+        position: absolute; inset: 0; z-index: 5;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+        opacity: 0.05;
+        mix-blend-mode: overlay;
+        pointer-events: none;
+      }
+
+      .dots {
+        position: absolute; inset: 0; z-index: 0;
+        background-image: radial-gradient(rgba(255,255,255,0.06) 1.5px, transparent 1.5px);
+        background-size: 26px 26px;
+        -webkit-mask-image: radial-gradient(circle at 30% 50%, #000, transparent 75%);
+        mask-image: radial-gradient(circle at 30% 50%, #000, transparent 75%);
+        pointer-events: none;
+      }
+
+      .showcase > *:not(.dots):not(.sticker) { position: relative; z-index: 2; }
+
+      .sticker {
+        position: absolute; top: 2.5rem; right: 2.5rem; z-index: 3;
+        transform: rotate(9deg);
+        background: #ff6b00; color: #000;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 700; font-size: 0.78rem; letter-spacing: 0.08em;
+        padding: 0.55rem 0.95rem; border-radius: 0.6rem;
+      }
+
+      .product-img {
+        position: relative;
+        width: 16rem; height: 16rem;
+        flex-shrink: 0;
+        background: radial-gradient(circle at 35% 30%, #3a352f, #1a1714);
+        border: 1px solid rgba(255, 107, 0, 0.25);
+        border-radius: 2rem;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 7rem;
+      }
+
+      .product-img::after {
+        content: "";
+        position: absolute; inset: 0.7rem;
+        border: 1.5px dashed rgba(255,107,0,0.4);
+        border-radius: 1.5rem;
+        pointer-events: none;
+      }
+
+      .details { display: flex; flex-direction: column; gap: 0.7rem; }
+
+      .details h3 { font-size: 2.6rem; font-weight: 800; letter-spacing: -0.02em; }
+
+      .tagline { font-size: 1rem; color: rgba(255,255,255,0.6); max-width: 22rem; }
+
+      .rating {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.85rem; color: #ffb300;
+      }
+
+      .price-row { display: flex; align-items: baseline; gap: 0.7rem; }
+      .old-price {
+        font-size: 1.3rem; font-weight: 600;
+        color: rgba(255,255,255,0.4); text-decoration: line-through;
+      }
+      .price-big { font-size: 2.4rem; font-weight: 800; color: #ff6b00; }
+
+      .specs { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+      .spec {
+        padding: 0.35rem 0.85rem;
+        border: 1px solid rgba(255,255,255,0.16);
+        border-radius: 9999px;
+        font-size: 0.75rem; font-weight: 600;
+        color: rgba(255,255,255,0.8);
+      }
+
+      .buy-btn {
+        align-self: flex-start;
+        margin-top: 0.5rem;
+        background: #ff6b00; color: #000;
+        border: none; padding: 0.9rem 2rem;
+        border-radius: 9999px;
+        font-family: inherit; font-weight: 800; font-size: 1rem;
+        cursor: pointer; transition: transform 0.2s;
+      }
+      .buy-btn:hover { transform: translateY(-2px); }
+
+      /*
+      Square layout
+      */
+      @media (max-aspect-ratio: 7/5) {
+        .showcase { flex-direction: column; text-align: center; gap: 2.25rem; }
+        .details { align-items: center; }
+        .price-row, .specs { justify-content: center; }
+        .buy-btn { align-self: center; }
+        .product-img { width: 15rem; height: 15rem; }
+      }
+
+      /*
+      Story layout (tall)
+      */
+      @media (max-aspect-ratio: 3/4) {
+        .showcase { flex-direction: column; text-align: center; gap: 2.5rem; padding: 5rem 4rem; }
+        .details { align-items: center; gap: 1rem; }
+        .price-row, .specs { justify-content: center; }
+        .buy-btn { align-self: center; }
+        .product-img { width: 22rem; height: 22rem; font-size: 10rem; }
+        .details h3 { font-size: 3.6rem; }
+        .tagline { font-size: 1.4rem; max-width: 100%; }
+        .price-big { font-size: 3.2rem; }
+        .old-price { font-size: 1.8rem; }
+        .rating { font-size: 1.2rem; }
+        .spec { font-size: 1rem; padding: 0.5rem 1.1rem; }
+        .buy-btn { font-size: 1.5rem; padding: 1.2rem 2.8rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="showcase">
+      <div class="dots"></div>
+      <div class="sticker">NEW DROP</div>
+      <div class="product-img"><span class="product-emoji">🎧</span></div>
+      <div class="details">
+        <h3>SoundFlow Pro</h3>
+        <p class="tagline">Studio-grade sound, all-day comfort.</p>
+        <span class="rating">★★★★★ 4.9 (2.1k reviews)</span>
+        <div class="price-row">
+          <span class="old-price">$129</span>
+          <span class="price-big">$8.00</span>
+        </div>
+        <div class="specs">
+          <span class="spec" id="spec-1">40h battery</span>
+          <span class="spec" id="spec-2">ANC</span>
+          <span class="spec" id="spec-3">USB-C</span>
+        </div>
+        <button class="buy-btn">PRE-ORDER</button>
+      </div>
+    </div>
+    <script src="/templates/runtime.js"></script>
+  </body>
+</html>
